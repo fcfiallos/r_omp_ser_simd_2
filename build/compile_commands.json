@@ -34,5 +34,77 @@
   "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O2 -g -DNDEBUG -o CMakeFiles\\fractal_julia.dir\\RelWithDebInfo\\implementaciones_BLUR.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\implementaciones_BLUR.cpp",
   "file": "E:/paralela/r_omp_ser_simd_2/implementaciones_BLUR.cpp",
   "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/fractal_julia.dir/RelWithDebInfo/implementaciones_BLUR.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -g -o CMakeFiles\\rep2.dir\\Debug\\main_2.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\main_2.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/main_2.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Debug/main_2.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -g -o CMakeFiles\\rep2.dir\\Debug\\producto_escalar.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\producto_escalar.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/producto_escalar.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Debug/producto_escalar.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -g -o CMakeFiles\\rep2.dir\\Debug\\reduccion_vector.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\reduccion_vector.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/reduccion_vector.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Debug/reduccion_vector.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -g -o CMakeFiles\\rep2.dir\\Debug\\producto_matrices.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\producto_matrices.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/producto_matrices.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Debug/producto_matrices.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O3 -DNDEBUG -o CMakeFiles\\rep2.dir\\Release\\main_2.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\main_2.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/main_2.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Release/main_2.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O3 -DNDEBUG -o CMakeFiles\\rep2.dir\\Release\\producto_escalar.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\producto_escalar.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/producto_escalar.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Release/producto_escalar.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O3 -DNDEBUG -o CMakeFiles\\rep2.dir\\Release\\reduccion_vector.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\reduccion_vector.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/reduccion_vector.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Release/reduccion_vector.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O3 -DNDEBUG -o CMakeFiles\\rep2.dir\\Release\\producto_matrices.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\producto_matrices.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/producto_matrices.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/Release/producto_matrices.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O2 -g -DNDEBUG -o CMakeFiles\\rep2.dir\\RelWithDebInfo\\main_2.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\main_2.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/main_2.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/RelWithDebInfo/main_2.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O2 -g -DNDEBUG -o CMakeFiles\\rep2.dir\\RelWithDebInfo\\producto_escalar.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\producto_escalar.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/producto_escalar.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/RelWithDebInfo/producto_escalar.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O2 -g -DNDEBUG -o CMakeFiles\\rep2.dir\\RelWithDebInfo\\reduccion_vector.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\reduccion_vector.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/reduccion_vector.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/RelWithDebInfo/reduccion_vector.cpp.obj"
+},
+{
+  "directory": "E:/paralela/r_omp_ser_simd_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp  -O2 -g -DNDEBUG -o CMakeFiles\\rep2.dir\\RelWithDebInfo\\producto_matrices.cpp.obj -c E:\\paralela\\r_omp_ser_simd_2\\producto_matrices.cpp",
+  "file": "E:/paralela/r_omp_ser_simd_2/producto_matrices.cpp",
+  "output": "E:/paralela/r_omp_ser_simd_2/build/CMakeFiles/rep2.dir/RelWithDebInfo/producto_matrices.cpp.obj"
 }
 ]

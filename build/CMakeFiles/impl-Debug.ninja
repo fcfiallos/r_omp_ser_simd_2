@@ -80,15 +80,83 @@ build Debug/fractal_julia.exe: CXX_EXECUTABLE_LINKER__fractal_julia_Debug CMakeF
   TARGET_IMPLIB = Debug\libfractal_julia.dll.a
   TARGET_PDB = fractal_julia.exe.dbg
 
+# =============================================================================
+# Object build statements for EXECUTABLE target rep2
+
+
+#############################################
+# Order-only phony target for rep2
+
+build cmake_object_order_depends_target_rep2_DEBUG: phony || .
+
+build CMakeFiles/rep2.dir/Debug/main_2.cpp.obj: CXX_COMPILER__rep2_unscanned_Debug E$:/paralela/r_omp_ser_simd_2/main_2.cpp || cmake_object_order_depends_target_rep2_DEBUG
+  CONFIG = Debug
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Debug\"
+  DEP_FILE = CMakeFiles\rep2.dir\Debug\main_2.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -g
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Debug
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Debug
+
+build CMakeFiles/rep2.dir/Debug/producto_escalar.cpp.obj: CXX_COMPILER__rep2_unscanned_Debug E$:/paralela/r_omp_ser_simd_2/producto_escalar.cpp || cmake_object_order_depends_target_rep2_DEBUG
+  CONFIG = Debug
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Debug\"
+  DEP_FILE = CMakeFiles\rep2.dir\Debug\producto_escalar.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -g
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Debug
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Debug
+
+build CMakeFiles/rep2.dir/Debug/reduccion_vector.cpp.obj: CXX_COMPILER__rep2_unscanned_Debug E$:/paralela/r_omp_ser_simd_2/reduccion_vector.cpp || cmake_object_order_depends_target_rep2_DEBUG
+  CONFIG = Debug
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Debug\"
+  DEP_FILE = CMakeFiles\rep2.dir\Debug\reduccion_vector.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -g
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Debug
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Debug
+
+build CMakeFiles/rep2.dir/Debug/producto_matrices.cpp.obj: CXX_COMPILER__rep2_unscanned_Debug E$:/paralela/r_omp_ser_simd_2/producto_matrices.cpp || cmake_object_order_depends_target_rep2_DEBUG
+  CONFIG = Debug
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Debug\"
+  DEP_FILE = CMakeFiles\rep2.dir\Debug\producto_matrices.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -g
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Debug
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Debug
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target rep2
+
+
+#############################################
+# Link the executable Debug\rep2.exe
+
+build Debug/rep2.exe: CXX_EXECUTABLE_LINKER__rep2_Debug CMakeFiles/rep2.dir/Debug/main_2.cpp.obj CMakeFiles/rep2.dir/Debug/producto_escalar.cpp.obj CMakeFiles/rep2.dir/Debug/reduccion_vector.cpp.obj CMakeFiles/rep2.dir/Debug/producto_matrices.cpp.obj | C$:/tools/vcpkg/installed/x64-mingw-dynamic/debug/lib/libfmtd.dll.a
+  CONFIG = Debug
+  FLAGS = -mavx2 -fopenmp  -g
+  LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/debug/lib/libfmtd.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\rep2.dir\Debug
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\r_omp_ser_simd_2\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/r_omp_ser_simd_2/build/Debug/rep2.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/debug/bin -OutVariable out"
+  PRE_LINK = cd .
+  TARGET_FILE = Debug\rep2.exe
+  TARGET_IMPLIB = Debug\librep2.dll.a
+  TARGET_PDB = rep2.exe.dbg
+
 build fractal_julia.exe$:Debug: phony Debug/fractal_julia.exe
 
 build fractal_julia$:Debug: phony Debug/fractal_julia.exe
+
+build rep2.exe$:Debug: phony Debug/rep2.exe
+
+build rep2$:Debug: phony Debug/rep2.exe
 
 
 #############################################
 # Folder: E:/paralela/r_omp_ser_simd_2/build
 
-build all$:Debug: phony Debug/fractal_julia.exe
+build all$:Debug: phony Debug/fractal_julia.exe Debug/rep2.exe
 
 
 #############################################

@@ -1,5 +1,18 @@
 # ninja log v7
-91	1272	7924467160373766	CMakeFiles/fractal_julia.dir/Debug/main.cpp.obj	f39e20dde9c85725
 9	4127	7924559802017900	CMakeFiles/fractal_julia.dir/Debug/main.cpp.obj	f39e20dde9c85725
 10	4995	7924563408249124	CMakeFiles/fractal_julia.dir/Debug/implementaciones_BLUR.cpp.obj	3c39bfe7267f11bd
 5002	9924	7924563458176465	Debug/fractal_julia.exe	b0775e600f2b6adb
+78	4009	7924649178074405	CMakeFiles/rep2.dir/Debug/main_2.cpp.obj	207d9aa708b4fccc
+128	5526	7924628022471187	CMakeFiles/rep2.dir/Debug/producto_escalar.cpp.obj	69160e6aeea5297f
+4555	11649	7924649222830770	Debug/rep2.exe	f04760ca825180a6
+153	4555	7924649178799224	CMakeFiles/rep2.dir/Debug/reduccion_vector.cpp.obj	79650da27d84354a
+134	8782	7924754460331944	CMakeFiles/rep2.dir/Debug/producto_matrices.cpp.obj	82718dc11cfbbb2c
+96	8831	7924754459957395	CMakeFiles/rep2.dir/Debug/main_2.cpp.obj	207d9aa708b4fccc
+8833	15347	7924754547340617	Debug/rep2.exe	40e4c791d5ca3aad
+14	2703	7924755352623298	CMakeFiles/rep2.dir/Debug/main_2.cpp.obj	207d9aa708b4fccc
+2708	6419	7924755379555892	Debug/rep2.exe	40e4c791d5ca3aad
+405	4904	7924758665044521	CMakeFiles/rep2.dir/Debug/main_2.cpp.obj	207d9aa708b4fccc
+491	5108	7924758665935266	CMakeFiles/rep2.dir/Debug/producto_matrices.cpp.obj	82718dc11cfbbb2c
+5109	14074	7924758712075264	Debug/rep2.exe	40e4c791d5ca3aad
+62	3102	7924759800934216	CMakeFiles/rep2.dir/Debug/main_2.cpp.obj	207d9aa708b4fccc
+3104	8574	7924759831362482	Debug/rep2.exe	40e4c791d5ca3aad

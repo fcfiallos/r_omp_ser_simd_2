@@ -15,7 +15,8 @@
 					"source" : ".",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -30,7 +31,8 @@
 					"name" : "FractalJulia",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -41,6 +43,13 @@
 					"id" : "fractal_julia::@6890427a1f51a3e7e1df",
 					"jsonFile" : "target-fractal_julia-Debug-9024a4f7274a0cf059f8.json",
 					"name" : "fractal_julia",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rep2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rep2-Debug-25eb3c986f2b77a4ab27.json",
+					"name" : "rep2",
 					"projectIndex" : 0
 				}
 			]
@@ -59,7 +68,8 @@
 					"source" : ".",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -74,7 +84,8 @@
 					"name" : "FractalJulia",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -85,6 +96,13 @@
 					"id" : "fractal_julia::@6890427a1f51a3e7e1df",
 					"jsonFile" : "target-fractal_julia-Release-c4aee4987aa3820590a8.json",
 					"name" : "fractal_julia",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rep2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rep2-Release-6ae3354e31ed00d61476.json",
+					"name" : "rep2",
 					"projectIndex" : 0
 				}
 			]
@@ -103,7 +121,8 @@
 					"source" : ".",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -118,7 +137,8 @@
 					"name" : "FractalJulia",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -129,6 +149,13 @@
 					"id" : "fractal_julia::@6890427a1f51a3e7e1df",
 					"jsonFile" : "target-fractal_julia-RelWithDebInfo-8d5a2927e5ef3cfac9b5.json",
 					"name" : "fractal_julia",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rep2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rep2-RelWithDebInfo-2a6486635420f84d5912.json",
+					"name" : "rep2",
 					"projectIndex" : 0
 				}
 			]

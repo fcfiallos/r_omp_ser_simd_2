@@ -10,6 +10,10 @@ build fractal_julia: phony Debug/fractal_julia.exe
 
 build fractal_julia.exe: phony Debug/fractal_julia.exe
 
+build rep2: phony Debug/rep2.exe
+
+build rep2.exe: phony Debug/rep2.exe
+
 
 #############################################
 # Folder: E:/paralela/r_omp_ser_simd_2/build

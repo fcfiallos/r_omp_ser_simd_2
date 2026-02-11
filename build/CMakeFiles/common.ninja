@@ -84,19 +84,19 @@ build CMakeFiles/cmake_byproducts_for_clean_target: phony
 #############################################
 # Clean byproducts.
 
-build CMakeFiles/cmake_byproducts_for_clean_target$:Debug: phony Debug/fractal_julia.exe
+build CMakeFiles/cmake_byproducts_for_clean_target$:Debug: phony Debug/fractal_julia.exe Debug/rep2.exe
 
 
 #############################################
 # Clean byproducts.
 
-build CMakeFiles/cmake_byproducts_for_clean_target$:Release: phony Release/fractal_julia.exe
+build CMakeFiles/cmake_byproducts_for_clean_target$:Release: phony Release/fractal_julia.exe Release/rep2.exe
 
 
 #############################################
 # Clean byproducts.
 
-build CMakeFiles/cmake_byproducts_for_clean_target$:RelWithDebInfo: phony RelWithDebInfo/fractal_julia.exe
+build CMakeFiles/cmake_byproducts_for_clean_target$:RelWithDebInfo: phony RelWithDebInfo/fractal_julia.exe RelWithDebInfo/rep2.exe
 
 
 #############################################

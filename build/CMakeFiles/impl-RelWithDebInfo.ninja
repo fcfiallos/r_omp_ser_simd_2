@@ -80,15 +80,83 @@ build RelWithDebInfo/fractal_julia.exe: CXX_EXECUTABLE_LINKER__fractal_julia_Rel
   TARGET_IMPLIB = RelWithDebInfo\libfractal_julia.dll.a
   TARGET_PDB = fractal_julia.exe.dbg
 
+# =============================================================================
+# Object build statements for EXECUTABLE target rep2
+
+
+#############################################
+# Order-only phony target for rep2
+
+build cmake_object_order_depends_target_rep2_RELWITHDEBINFO: phony || .
+
+build CMakeFiles/rep2.dir/RelWithDebInfo/main_2.cpp.obj: CXX_COMPILER__rep2_unscanned_RelWithDebInfo E$:/paralela/r_omp_ser_simd_2/main_2.cpp || cmake_object_order_depends_target_rep2_RELWITHDEBINFO
+  CONFIG = RelWithDebInfo
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
+  DEP_FILE = CMakeFiles\rep2.dir\RelWithDebInfo\main_2.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O2 -g -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+
+build CMakeFiles/rep2.dir/RelWithDebInfo/producto_escalar.cpp.obj: CXX_COMPILER__rep2_unscanned_RelWithDebInfo E$:/paralela/r_omp_ser_simd_2/producto_escalar.cpp || cmake_object_order_depends_target_rep2_RELWITHDEBINFO
+  CONFIG = RelWithDebInfo
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
+  DEP_FILE = CMakeFiles\rep2.dir\RelWithDebInfo\producto_escalar.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O2 -g -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+
+build CMakeFiles/rep2.dir/RelWithDebInfo/reduccion_vector.cpp.obj: CXX_COMPILER__rep2_unscanned_RelWithDebInfo E$:/paralela/r_omp_ser_simd_2/reduccion_vector.cpp || cmake_object_order_depends_target_rep2_RELWITHDEBINFO
+  CONFIG = RelWithDebInfo
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
+  DEP_FILE = CMakeFiles\rep2.dir\RelWithDebInfo\reduccion_vector.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O2 -g -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+
+build CMakeFiles/rep2.dir/RelWithDebInfo/producto_matrices.cpp.obj: CXX_COMPILER__rep2_unscanned_RelWithDebInfo E$:/paralela/r_omp_ser_simd_2/producto_matrices.cpp || cmake_object_order_depends_target_rep2_RELWITHDEBINFO
+  CONFIG = RelWithDebInfo
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
+  DEP_FILE = CMakeFiles\rep2.dir\RelWithDebInfo\producto_matrices.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O2 -g -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target rep2
+
+
+#############################################
+# Link the executable RelWithDebInfo\rep2.exe
+
+build RelWithDebInfo/rep2.exe: CXX_EXECUTABLE_LINKER__rep2_RelWithDebInfo CMakeFiles/rep2.dir/RelWithDebInfo/main_2.cpp.obj CMakeFiles/rep2.dir/RelWithDebInfo/producto_escalar.cpp.obj CMakeFiles/rep2.dir/RelWithDebInfo/reduccion_vector.cpp.obj CMakeFiles/rep2.dir/RelWithDebInfo/producto_matrices.cpp.obj | C$:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a
+  CONFIG = RelWithDebInfo
+  FLAGS = -mavx2 -fopenmp  -O2 -g -DNDEBUG
+  LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\rep2.dir\RelWithDebInfo
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\r_omp_ser_simd_2\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/r_omp_ser_simd_2/build/RelWithDebInfo/rep2.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  PRE_LINK = cd .
+  TARGET_FILE = RelWithDebInfo\rep2.exe
+  TARGET_IMPLIB = RelWithDebInfo\librep2.dll.a
+  TARGET_PDB = rep2.exe.dbg
+
 build fractal_julia.exe$:RelWithDebInfo: phony RelWithDebInfo/fractal_julia.exe
 
 build fractal_julia$:RelWithDebInfo: phony RelWithDebInfo/fractal_julia.exe
+
+build rep2.exe$:RelWithDebInfo: phony RelWithDebInfo/rep2.exe
+
+build rep2$:RelWithDebInfo: phony RelWithDebInfo/rep2.exe
 
 
 #############################################
 # Folder: E:/paralela/r_omp_ser_simd_2/build
 
-build all$:RelWithDebInfo: phony RelWithDebInfo/fractal_julia.exe
+build all$:RelWithDebInfo: phony RelWithDebInfo/fractal_julia.exe RelWithDebInfo/rep2.exe
 
 
 #############################################

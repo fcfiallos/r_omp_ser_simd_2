@@ -80,15 +80,83 @@ build Release/fractal_julia.exe: CXX_EXECUTABLE_LINKER__fractal_julia_Release CM
   TARGET_IMPLIB = Release\libfractal_julia.dll.a
   TARGET_PDB = fractal_julia.exe.dbg
 
+# =============================================================================
+# Object build statements for EXECUTABLE target rep2
+
+
+#############################################
+# Order-only phony target for rep2
+
+build cmake_object_order_depends_target_rep2_RELEASE: phony || .
+
+build CMakeFiles/rep2.dir/Release/main_2.cpp.obj: CXX_COMPILER__rep2_unscanned_Release E$:/paralela/r_omp_ser_simd_2/main_2.cpp || cmake_object_order_depends_target_rep2_RELEASE
+  CONFIG = Release
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
+  DEP_FILE = CMakeFiles\rep2.dir\Release\main_2.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O3 -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Release
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Release
+
+build CMakeFiles/rep2.dir/Release/producto_escalar.cpp.obj: CXX_COMPILER__rep2_unscanned_Release E$:/paralela/r_omp_ser_simd_2/producto_escalar.cpp || cmake_object_order_depends_target_rep2_RELEASE
+  CONFIG = Release
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
+  DEP_FILE = CMakeFiles\rep2.dir\Release\producto_escalar.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O3 -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Release
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Release
+
+build CMakeFiles/rep2.dir/Release/reduccion_vector.cpp.obj: CXX_COMPILER__rep2_unscanned_Release E$:/paralela/r_omp_ser_simd_2/reduccion_vector.cpp || cmake_object_order_depends_target_rep2_RELEASE
+  CONFIG = Release
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
+  DEP_FILE = CMakeFiles\rep2.dir\Release\reduccion_vector.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O3 -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Release
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Release
+
+build CMakeFiles/rep2.dir/Release/producto_matrices.cpp.obj: CXX_COMPILER__rep2_unscanned_Release E$:/paralela/r_omp_ser_simd_2/producto_matrices.cpp || cmake_object_order_depends_target_rep2_RELEASE
+  CONFIG = Release
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
+  DEP_FILE = CMakeFiles\rep2.dir\Release\producto_matrices.cpp.obj.d
+  FLAGS = -mavx2 -fopenmp  -O3 -DNDEBUG
+  INCLUDES = -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\rep2.dir\Release
+  OBJECT_FILE_DIR = CMakeFiles\rep2.dir\Release
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target rep2
+
+
+#############################################
+# Link the executable Release\rep2.exe
+
+build Release/rep2.exe: CXX_EXECUTABLE_LINKER__rep2_Release CMakeFiles/rep2.dir/Release/main_2.cpp.obj CMakeFiles/rep2.dir/Release/producto_escalar.cpp.obj CMakeFiles/rep2.dir/Release/reduccion_vector.cpp.obj CMakeFiles/rep2.dir/Release/producto_matrices.cpp.obj | C$:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a
+  CONFIG = Release
+  FLAGS = -mavx2 -fopenmp  -O3 -DNDEBUG
+  LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\rep2.dir\Release
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\r_omp_ser_simd_2\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/r_omp_ser_simd_2/build/Release/rep2.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  PRE_LINK = cd .
+  TARGET_FILE = Release\rep2.exe
+  TARGET_IMPLIB = Release\librep2.dll.a
+  TARGET_PDB = rep2.exe.dbg
+
 build fractal_julia.exe$:Release: phony Release/fractal_julia.exe
 
 build fractal_julia$:Release: phony Release/fractal_julia.exe
+
+build rep2.exe$:Release: phony Release/rep2.exe
+
+build rep2$:Release: phony Release/rep2.exe
 
 
 #############################################
 # Folder: E:/paralela/r_omp_ser_simd_2/build
 
-build all$:Release: phony Release/fractal_julia.exe
+build all$:Release: phony Release/fractal_julia.exe Release/rep2.exe
 
 
 #############################################
